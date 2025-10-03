@@ -1,0 +1,6 @@
+com\example\affiliate\controller\ProductController.class
+com\example\affiliate\service\ProductService.class
+com\example\affiliate\repository\ProductRepository.class
+com\example\affiliate\model\Product.class
+com\example\affiliate\AffiliateBackendApplication.class
+com\example\affiliate\AffiliateBackendApplication$1.class
